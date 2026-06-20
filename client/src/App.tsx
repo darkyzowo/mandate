@@ -11,6 +11,7 @@ import type { LegalDocId } from './content/legal';
 import type { ClassifiedTrigger, EnrichedFirm, FCAFirm, OutboundSequence, PersonaType } from './types';
 import { URGENCY_ORDER } from './types';
 import { getSequenceStaleInfo } from './utils/sequenceStale';
+import { openZeroInNewTab } from './utils/zeroLinks';
 import {
   defaultPlayState,
   hasGeneratedPlay,
@@ -39,6 +40,7 @@ export default function App() {
   const [pushStatus, setPushStatus] = useState<PushStatus>('idle');
   const [pushHint, setPushHint] = useState<string | null>(null);
   const [demoContactEmail, setDemoContactEmail] = useState<string | null>(null);
+  const [zeroAppUrl, setZeroAppUrl] = useState<string | null>(null);
   const [generating, setGenerating] = useState(false);
   const [refreshing, setRefreshing] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -72,6 +74,7 @@ export default function App() {
       pushStatus,
       pushHint,
       demoContactEmail,
+      zeroAppUrl,
       persona,
       vendorDescription,
       selectedFirmIndex,
@@ -82,6 +85,7 @@ export default function App() {
     pushStatus,
     pushHint,
     demoContactEmail,
+    zeroAppUrl,
     persona,
     vendorDescription,
     selectedFirmIndex,
@@ -106,6 +110,7 @@ export default function App() {
     setPushStatus(cached.pushStatus);
     setPushHint(cached.pushHint);
     setDemoContactEmail(cached.demoContactEmail);
+    setZeroAppUrl(cached.zeroAppUrl ?? null);
     setPersona(cached.persona);
     setVendorDescription(cached.vendorDescription);
     setSelectedFirmIndex(cached.selectedFirmIndex);
@@ -181,7 +186,8 @@ export default function App() {
     setPushStatus('idle');
     setPushHint(null);
     setDemoContactEmail(null);
-      setSteps({ feed: 'idle', classify: 'idle', firms: 'idle', enrich: 'idle', generate: 'idle', push: 'idle' });
+    setZeroAppUrl(null);
+    setSteps({ feed: 'idle', classify: 'idle', firms: 'idle', enrich: 'idle', generate: 'idle', push: 'idle' });
 
     try {
       setStep('feed', 'loading');
@@ -234,6 +240,7 @@ export default function App() {
     setPushStatus('idle');
     setPushHint(null);
     setDemoContactEmail(null);
+    setZeroAppUrl(null);
     setStep('generate', 'loading');
 
     try {
@@ -251,6 +258,7 @@ export default function App() {
         pushStatus: 'idle',
         pushHint: null,
         demoContactEmail: null,
+        zeroAppUrl: null,
         persona,
         vendorDescription,
         selectedFirmIndex,
@@ -276,15 +284,19 @@ export default function App() {
         const nextPushStatus: PushStatus = 'success';
         const hint = result.message ?? `Open Companies → ${result.company_name ?? 'target firm'} → Notes`;
         const email = result.contact_email ?? null;
+        const appUrl = result.zero_app_url ?? 'https://app.zero.inc/';
         setPushStatus(nextPushStatus);
         setPushHint(hint);
         setDemoContactEmail(email);
+        setZeroAppUrl(appUrl);
         setStep('push', 'done');
+        openZeroInNewTab(appUrl);
         playCacheRef.current[selected.id] = snapshotPlayState({
           sequence,
           pushStatus: nextPushStatus,
           pushHint: hint,
           demoContactEmail: email,
+          zeroAppUrl: appUrl,
           persona,
           vendorDescription,
           selectedFirmIndex,
@@ -419,6 +431,7 @@ export default function App() {
             pushStatus={pushStatus}
             pushHint={pushHint}
             demoContactEmail={demoContactEmail}
+            zeroAppUrl={zeroAppUrl}
             onPush={handlePush}
             pushing={pushStatus === 'pushing'}
             sequenceStale={sequenceStale}

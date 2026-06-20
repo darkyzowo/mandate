@@ -7,6 +7,7 @@ export interface TriggerPlayState {
   pushStatus: PushStatus;
   pushHint: string | null;
   demoContactEmail: string | null;
+  zeroAppUrl: string | null;
   persona: PersonaType | null;
   vendorDescription: string;
   selectedFirmIndex: number;
@@ -21,6 +22,7 @@ export function defaultPlayState(
     pushStatus: 'idle',
     pushHint: null,
     demoContactEmail: null,
+    zeroAppUrl: null,
     persona: trigger.buyer_personas[0] ?? 'CCO',
     vendorDescription: defaultVendor,
     selectedFirmIndex: 0,
@@ -32,6 +34,7 @@ export function snapshotPlayState(state: {
   pushStatus: PushStatus;
   pushHint: string | null;
   demoContactEmail: string | null;
+  zeroAppUrl: string | null;
   persona: PersonaType | null;
   vendorDescription: string;
   selectedFirmIndex: number;

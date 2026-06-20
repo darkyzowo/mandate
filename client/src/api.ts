@@ -70,6 +70,7 @@ export async function pushToCRM(sequence: OutboundSequence): Promise<{
   contact_id?: string;
   contact_email?: string;
   task_ids?: string[];
+  zero_app_url?: string;
   message?: string;
   error?: string;
 }> {

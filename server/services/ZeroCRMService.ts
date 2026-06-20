@@ -1,6 +1,7 @@
 import { OutboundSequence, PersonaType, SequenceStep } from '../types';
 
 const ZERO_API_BASE = 'https://api.zero.inc';
+const ZERO_APP_BASE = 'https://app.zero.inc';
 
 const PERSONA_TITLES: Record<PersonaType, string> = {
   CCO: 'Chief Compliance Officer',
@@ -20,6 +21,7 @@ export interface ZeroPushResult {
   contact_id?: string;
   contact_email?: string;
   task_ids?: string[];
+  zero_app_url?: string;
   message?: string;
   error?: string;
 }
@@ -100,6 +102,7 @@ export class ZeroCRMService {
         contact_id: contact.id,
         contact_email: demoEmail,
         task_ids: taskIds,
+        zero_app_url: `${ZERO_APP_BASE}/`,
         message:
           `Rep war room ready in Zero: 1 Unify intel brief + ${taskIds.length - 1} scheduled email tasks + play note for ${company.name}. ` +
           `Open Tasks on the company record or Zero sidebar → Tasks. ` +

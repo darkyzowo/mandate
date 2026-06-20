@@ -931,6 +931,36 @@ body {
   gap: 6px;
 }
 
+.callout-title--scaile {
+  color: #67e8f9;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.callout--scaile {
+  border-color: rgba(34, 211, 238, 0.35);
+  background: rgba(34, 211, 238, 0.06);
+}
+
+.callout-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.btn-scaile {
+  background: rgba(34, 211, 238, 0.15);
+  border: 1px solid rgba(34, 211, 238, 0.4);
+  color: #67e8f9;
+}
+
+.btn-scaile:hover {
+  background: rgba(34, 211, 238, 0.25);
+}
+
 .callout-body {
   color: var(--text-muted);
   margin-bottom: 8px;
@@ -1257,4 +1287,11 @@ details.zero-guide[open] summary::before {
 .callout--war-room strong {
   display: block;
   margin-bottom: 6px;
+}
+
+.zero-open-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
 }

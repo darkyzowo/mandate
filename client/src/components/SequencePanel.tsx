@@ -2,6 +2,7 @@ import { useState } from 'react';
 import type { OutboundSequence, SequenceStep } from '../types';
 import { PERSONA_LABELS } from '../types';
 import { copyPlainText } from '../utils/clipboard';
+import { formatScaileAeoBrief, SCAILE_APP_URL } from '../utils/scaileBrief';
 
 const DEFAULT_DEMO_CONTACT_EMAIL = 'demo@example.com';
 
@@ -10,6 +11,7 @@ interface Props {
   pushStatus: 'idle' | 'pushing' | 'success' | 'preview';
   pushHint?: string | null;
   demoContactEmail?: string | null;
+  zeroAppUrl?: string | null;
   onPush: () => void;
   pushing: boolean;
   sequenceStale?: boolean;
@@ -56,6 +58,7 @@ export default function SequencePanel({
   pushStatus,
   pushHint,
   demoContactEmail,
+  zeroAppUrl,
   onPush,
   pushing,
   sequenceStale = false,
@@ -63,6 +66,7 @@ export default function SequencePanel({
 }: Props) {
   const [copiedStep, setCopiedStep] = useState<number | null>(null);
   const [copiedAll, setCopiedAll] = useState(false);
+  const [copiedScaile, setCopiedScaile] = useState(false);
   const [copyError, setCopyError] = useState<string | null>(null);
 
   if (!sequence) {
@@ -93,6 +97,17 @@ export default function SequencePanel({
       await copyPlainText(formatForZeroSequence(sequence, contactEmail));
       setCopiedAll(true);
       setTimeout(() => setCopiedAll(false), 2000);
+    } catch {
+      setCopyError('Copy failed — try again.');
+    }
+  };
+
+  const copyScaileBrief = async () => {
+    try {
+      setCopyError(null);
+      await copyPlainText(formatScaileAeoBrief(sequence));
+      setCopiedScaile(true);
+      setTimeout(() => setCopiedScaile(false), 2000);
     } catch {
       setCopyError('Copy failed — try again.');
     }
@@ -134,6 +149,11 @@ export default function SequencePanel({
           <p className="callout-body">
             Task 0 is your Unify intel brief. Tasks 1–3 are Day 0/3/7 email drafts. Copy into Gmail/Lightfern when due.
           </p>
+          {zeroAppUrl && (
+            <a href={zeroAppUrl} target="_blank" rel="noreferrer" className="callout-link">
+              Open Zero CRM →
+            </a>
+          )}
         </div>
       )}
 
@@ -159,6 +179,24 @@ export default function SequencePanel({
         >
           Get Lightfern extension →
         </a>
+      </div>
+
+      <div className="callout callout--scaile">
+        <div className="callout-title callout-title--scaile">
+          <span aria-hidden>◇</span> Inbound with Scaile
+        </div>
+        <p className="callout-body">
+          Mandate owns outbound. Scaile produces AEO content for the same regulatory trigger so your
+          brand gets cited when prospects ask ChatGPT or Perplexity compliance questions.
+        </p>
+        <div className="callout-actions">
+          <button type="button" className="btn btn-sm btn-scaile" onClick={copyScaileBrief}>
+            {copiedScaile ? 'Copied brief ✓' : 'Copy AEO brief for Scaile'}
+          </button>
+          <a href={SCAILE_APP_URL} target="_blank" rel="noreferrer" className="callout-link">
+            Open Scaile →
+          </a>
+        </div>
       </div>
 
       <div className="seq-steps">
