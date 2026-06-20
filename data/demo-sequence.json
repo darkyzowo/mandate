@@ -1,0 +1,35 @@
+{
+  "id": "c9ac3c8e-186e-4dda-9f17-4acf199ebdea",
+  "trigger_id": "CONSUMER_DUTY",
+  "trigger_name": "Consumer Duty Fair Value",
+  "regulatory_basis": "FCA PS22/9; Enforcement Watch Issue 1 (28 January 2026)",
+  "firm": {
+    "frn": "000001",
+    "name": "Demo Insurance Intermediary Ltd",
+    "firm_type": "Insurance Intermediary",
+    "status": "Authorised"
+  },
+  "persona": "CCO",
+  "vendor_description": "FairView automates FCA Consumer Duty fair-value assessments for insurance intermediaries. We generate board-ready fair value reports in 48 hours, cutting compliance team effort by 60%.",
+  "generated_at": "2026-06-20T12:24:03.319Z",
+  "steps": [
+    {
+      "step": 1,
+      "delay_days": 0,
+      "subject": "FCA Enforcement Watch: fair value gaps hit intermediaries",
+      "body": "FCA Enforcement Watch Issue 1, published 28 January 2026, names fair value assessment failures as a live supervisory priority for insurance intermediaries under PS22/9. The FCA expects firms to demonstrate, at board level, that every product in distribution delivers fair value to the end customer. Firms that cannot produce documented, evidenced fair value assessments now face direct supervisory engagement, not a warning letter.\n\nDemo Insurance Intermediary Ltd sits squarely in that scope. If your board cannot table a credible fair value report when a supervisor asks, that is a governance failure, and it sits with the CCO.\n\nFairView automates that assessment for insurance intermediaries specifically. We produce board-ready fair value reports in 48 hours, cutting the work your compliance team has to do by 60%.\n\nWorth a 20-minute call this week to see how it works for a firm your size?\n\n---\nThis message is commercial marketing, not compliance or legal advice. Firm data sourced from the FCA Financial Services Register (Open Government Licence v3.0). To unsubscribe, reply \"Unsubscribe\"."
+    },
+    {
+      "step": 2,
+      "delay_days": 3,
+      "subject": "What the FCA says intermediaries are getting wrong",
+      "body": "Enforcement Watch Issue 1 is specific about where insurance intermediaries fall short. The FCA finds that firms produce fair value assessments that are either too generic to evidence product-level value, or too disconnected from actual distribution costs to satisfy a supervisor. The board signs off a document. The document does not survive scrutiny.\n\nThat gap is where CCO accountability becomes personal. When supervision escalates, the FCA looks at what the board was shown and when. A fair value report that does not map remuneration to customer outcomes is not a fair value report. It is a liability.\n\nFirms using FairView generate assessments built around the FCA's own fair value framework criteria, product by product, with distribution cost breakdowns your board can actually defend.\n\n→ Board-ready output, not a spreadsheet\n→ Covers remuneration, product features, and customer outcome data\n→ Audit trail ready for FCA supervisory requests\n\nOpen to a quick walkthrough of what that looks like for Demo Insurance Intermediary Ltd?\n\n---\nThis message is commercial marketing, not compliance or legal advice. Firm data sourced from the FCA Financial Services Register (Open Government Licence v3.0). To unsubscribe, reply \"Unsubscribe\"."
+    },
+    {
+      "step": 3,
+      "delay_days": 7,
+      "subject": "Still worth 20 minutes on fair value reporting?",
+      "body": "The FCA supervisory pressure on fair value assessments is not easing. For Demo Insurance Intermediary Ltd, the question is whether your board has documentation it can put in front of a supervisor today.\n\nFairView gets you there in 48 hours. One conversation is enough to know whether it fits.\n\nCan we find 20 minutes this week?\n\n---\nThis message is commercial marketing, not compliance or legal advice. Firm data sourced from the FCA Financial Services Register (Open Government Licence v3.0). To unsubscribe, reply \"Unsubscribe\"."
+    }
+  ]
+}

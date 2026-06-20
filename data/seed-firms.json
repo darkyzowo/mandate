@@ -1,0 +1,22 @@
+[
+  {"frn":"307511","name":"Marsh Ltd","firm_type":"Insurance Intermediary","status":"Authorised","domain":"marsh.com"},
+  {"frn":"310451","name":"Aon UK Limited","firm_type":"Insurance Intermediary","status":"Authorised","domain":"aon.com"},
+  {"frn":"432886","name":"Willis Limited","firm_type":"Insurance Intermediary","status":"Authorised","domain":"willistowerswatson.com"},
+  {"frn":"460867","name":"Lockton Companies LLP","firm_type":"Insurance Intermediary","status":"Authorised","domain":"lockton.com"},
+  {"frn":"213473","name":"Gallagher Insurance Brokers Limited","firm_type":"Insurance Intermediary","status":"Authorised","domain":"ajg.com"},
+  {"frn":"900507","name":"Wise Payments Limited","firm_type":"Payment Institution","status":"Authorised","domain":"wise.com"},
+  {"frn":"900461","name":"Stripe Payments UK Limited","firm_type":"Payment Institution","status":"Authorised","domain":"stripe.com"},
+  {"frn":"597190","name":"GoCardless Ltd","firm_type":"Payment Institution","status":"Authorised","domain":"gocardless.com"},
+  {"frn":"900146","name":"Checkout Ltd","firm_type":"Payment Institution","status":"Authorised","domain":"checkout.com"},
+  {"frn":"530923","name":"Worldpay (UK) Limited","firm_type":"Payment Institution","status":"Authorised","domain":"worldpay.com"},
+  {"frn":"900562","name":"Revolut Ltd","firm_type":"Electronic Money Institution","status":"Authorised","domain":"revolut.com"},
+  {"frn":"900594","name":"Pockit Limited","firm_type":"Electronic Money Institution","status":"Authorised","domain":"pockit.com"},
+  {"frn":"900022","name":"Prepay Technologies Ltd","firm_type":"Electronic Money Institution","status":"Authorised","domain":"prepaidtechnologies.com"},
+  {"frn":"718803","name":"Monese Limited","firm_type":"Electronic Money Institution","status":"Authorised","domain":"monese.com"},
+  {"frn":"671140","name":"Equals Money PLC","firm_type":"Electronic Money Institution","status":"Authorised","domain":"equalsmoney.com"},
+  {"frn":"115248","name":"Hargreaves Lansdown Asset Management Ltd","firm_type":"Retail Investment Firm","status":"Authorised","domain":"hl.co.uk"},
+  {"frn":"651593","name":"AJ Bell Securities Limited","firm_type":"Retail Investment Firm","status":"Authorised","domain":"investcentre.co.uk"},
+  {"frn":"208543","name":"Interactive Investor Services Limited","firm_type":"Retail Investment Firm","status":"Authorised","domain":"ii.co.uk"},
+  {"frn":"552016","name":"Nutmeg Saving and Investment Limited","firm_type":"Retail Investment Firm","status":"Authorised","domain":"nutmeg.com"},
+  {"frn":"527839","name":"Vanguard Asset Management Limited","firm_type":"Retail Investment Firm","status":"Authorised","domain":"vanguard.co.uk"}
+]

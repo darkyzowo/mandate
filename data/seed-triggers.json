@@ -1,0 +1,42 @@
+[
+  {
+    "id": "seed_cd_ew01",
+    "title": "Enforcement Watch: Issue 1 (3 June to 31 December 2025)",
+    "date": "2026-01-28T00:00:00Z",
+    "url": "https://www.fca.org.uk/publications/corporate-documents/enforcement-watch-issue-1",
+    "summary": "FCA Enforcement Watch Issue 1 discloses 6 open Consumer Duty investigations including 2 into insurance firms described as the most serious cases. FCA opened 23 enforcement operations in H2 2025. FCA using VREQs and own-initiative requirements to restrict firms during investigations, not after.",
+    "source": "SEED"
+  },
+  {
+    "id": "seed_or_2026",
+    "title": "Operational resilience: one year on",
+    "date": "2026-03-27T00:00:00Z",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/march/operational-resilience-review",
+    "summary": "PRA and FCA review of operational resilience one year after the March 2025 deadline. Outstanding work identified on third-party and concentration risk following real outages at AWS, Azure and Cloudflare. Communications strategy testing and board accountability gaps flagged. Firms must demonstrate Important Business Services remain within impact tolerances.",
+    "source": "SEED"
+  },
+  {
+    "id": "seed_dora_2025",
+    "title": "DORA application: guidance for UK firms with EU operations",
+    "date": "2026-01-17T00:00:00Z",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/january/dora-uk-firms",
+    "summary": "DORA applied 17 January 2025. UK firms with EU subsidiaries, branches or providing ICT services to EU-regulated entities must comply with: Register of Information requirements, major ICT incident reporting within 4 hours of classification and 24 hours of detection, threat-led penetration testing, and contractual renegotiation with all significant ICT third-party providers.",
+    "source": "SEED"
+  },
+  {
+    "id": "seed_app_2025",
+    "title": "APP scams mandatory reimbursement: one year on",
+    "date": "2025-10-07T00:00:00Z",
+    "url": "https://www.psr.org.uk/our-work/app-scams/mandatory-reimbursement/",
+    "summary": "PSR reports 88% of APP fraud losses reimbursed to victims in first year vs 66% prior year. 126,000 claims submitted October 2024 to June 2025. Maximum reimbursement £85,000 per claim with 50:50 split between sending and receiving PSPs. Independent review by Frontier Economics expected Q2 2026. PSR consolidating into FCA.",
+    "source": "SEED"
+  },
+  {
+    "id": "seed_b31_ps126",
+    "title": "PS1/26: Implementation of the Basel 3.1 standards",
+    "date": "2026-01-15T00:00:00Z",
+    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2024/september/implementation-of-the-basel-3-1-standards-near-final-part-2",
+    "summary": "PRA confirms Basel 3.1 implementation date 1 January 2027. FRTB internal model approach deferred to 1 January 2028. Strong and Simple regime for Small Domestic Deposit Takers also starts 1 January 2027. Firms must begin capital calculation engine implementation and data management upgrades now to meet the 2027 deadline.",
+    "source": "SEED"
+  }
+]
